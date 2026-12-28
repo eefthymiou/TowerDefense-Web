@@ -1,0 +1,6 @@
+.vscode/
+build/
+build-web/
+emsdk/
+source_code/source_code
+.DS_Store
